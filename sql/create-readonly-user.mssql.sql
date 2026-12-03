@@ -21,7 +21,8 @@ GO
 ALTER ROLE [db_datareader] ADD MEMBER [ws_hcm_ai_assistant];
 GO
 
--- Необязательно — для монитора СУБД (DB_MONITOR_ENABLED=true), см. docs/02-database-user.md.
+-- Необязательно, нужно для мониторинга СУБД (DB_MONITOR_ENABLED=true). Подробно: глава 2
+-- «Пользователь базы данных» документации, docs/ws_hcm_ai_assistant-docs.pdf.
 -- SQL Server 2019 и старше:
 -- USE [master];
 -- GRANT VIEW SERVER STATE TO [ws_hcm_ai_assistant];

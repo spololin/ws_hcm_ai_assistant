@@ -13,7 +13,8 @@ GRANT SELECT ON ALL TABLES IN SCHEMA dbo TO ws_hcm_ai_assistant;
 ALTER DEFAULT PRIVILEGES FOR ROLE ВЛАДЕЛЕЦ_ТАБЛИЦ IN SCHEMA dbo
     GRANT SELECT ON TABLES TO ws_hcm_ai_assistant;
 
--- Необязательно — для монитора СУБД (DB_MONITOR_ENABLED=true), см. docs/02-database-user.md.
+-- Необязательно, нужно для мониторинга СУБД (DB_MONITOR_ENABLED=true). Подробно: глава 2
+-- «Пользователь базы данных» документации, docs/ws_hcm_ai_assistant-docs.pdf.
 -- GRANT pg_monitor TO ws_hcm_ai_assistant;
 -- Статистика времени выполнения: библиотеку pg_stat_statements ДОПИСАТЬ в shared_preload_libraries,
 -- перезапустить PostgreSQL, затем в базе HCM:

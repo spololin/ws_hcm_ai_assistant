@@ -41,7 +41,7 @@ labels: bug
 
 ## Окружение
 
-- ОС машины с Docker: Windows / Linux / macOS
+- ОС сервера с Docker: Windows / Linux / macOS
 - Docker: Desktop / Engine, версия
 - СУБД: MS SQL / PostgreSQL, версия
 - Каталог WebSoftServer: локальная папка / сетевая шара / копия
