@@ -20,7 +20,7 @@ labels: question
 
 ## Окружение (если вопрос про запуск)
 
-- ОС машины с Docker:
+- ОС сервера с Docker:
 - СУБД:
 - LLM-клиент:
 - Версия сервера (`curl http://localhost:3100/healthz`):
