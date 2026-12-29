@@ -44,7 +44,7 @@ MCP-клиент, иначе модель не увидит новые инст�
 В `.env` задайте тег:
 
 ```ini
-ASSISTANT_TAG=2.8.0-beta.42
+ASSISTANT_TAG=2.9.0-beta.43
 ```
 
 и выполните `docker compose up -d`. Тогда `docker compose pull` не скачает новый релиз.
